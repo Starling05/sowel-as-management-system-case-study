@@ -23,8 +23,11 @@ We designed and delivered a unified 5-part ecosystem backed by a **FastAPI** bac
 * **POS & Kitchen Display System (KDS):** Counter ordering connected directly to Yoco and a FIFO kitchen preparation screen.
 * **Admin Dashboard & CappuGenie:** Multi-campus analytics, recipe-level inventory deductions, QR clock-in/out shift tracking, and **CappuGenie**—an AI natural-language analytics assistant restricted to read-only SQL views.
 
-![System ERD](images/erd.png)
-![Admin Dashboard](images/admin-dashboard.png)
+<p align="center">
+  <img src="flyer-front.png" alt="Sowel As System Overview Flyer - Front" width="46%">
+  &nbsp;&nbsp;
+  <img src="flyer-back.png" alt="Sowel As System Overview Flyer - Back" width="46%">
+</p>
 
 ## 3. My Contributions & Leadership
 * **Agile/Scrum Coordination:** Led weekly stand-ups, managed task allocation via GitLab Issues, set early internal deadlines, and handled transparent scope/timeline communication with our clients and mentors when team availability shifted.
