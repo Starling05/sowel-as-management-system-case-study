@@ -1,3 +1,5 @@
+![Team 9 Bit with Agile Bridge at Akademia Capstone Awards](TeamWithAgileBridge.jpg)
+
 # Sowel As – Integrated Coffee Shop Management Ecosystem (Case Study)
 
 🏆 **1st Place Winner** – Akademia 3rd-Year Capstone Awards (Sponsored by Agile Bridge)  
