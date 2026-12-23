@@ -1,4 +1,7 @@
-<img align="center" src="TeamWithAgileBridge.jpg" alt="Team 9 Bit with Agile Bridge at Akademia Capstone Awards" width="550">
+<p align="center">
+  <img src="TeamWithAgileBridge.jpg" alt="Team 9 Bit with Agile Bridge at Akademia Capstone Awards" width="550">
+</p>
+
 
 # Sowel As – Integrated Coffee Shop Management Ecosystem (Case Study)
 
